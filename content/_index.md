@@ -5,8 +5,8 @@ description: Anetos is a batteries-included web framework for Go — routing, da
 ---
 
 <div class="hx:mt-6 hx:mb-6">
-{{< hextra/hero-badge link="news/v0.5/" >}}
-  v0.5, the first public release, is out
+{{< hextra/hero-badge link="news/v0.6/" >}}
+  v0.6 is out: pages in React, Svelte and Vue
   {{< icon name="arrow-circle-right" attributes="height=14" >}}
 {{< /hextra/hero-badge >}}
 </div>
@@ -55,7 +55,7 @@ go build -o blog . && ./blog   # web, queue workers and the scheduler, in one bi
   {{< hextra/feature-card
     icon="switch-horizontal"
     title="HTTP that stays net/http"
-    subtitle="A router, typed handlers that bind and validate their input, middleware, sessions, CSRF and htmx-friendly views."
+    subtitle="A router, typed handlers that bind and validate their input, middleware, sessions, CSRF, and views in templ and htmx or in React, Svelte and Vue."
     link="https://docs.anetos.dev/guides/handlers/"
   >}}
   {{< hextra/feature-card
@@ -141,6 +141,6 @@ r.Post("/notes", web.H(h.Create)).Name("notes.create")
 
 ## Status
 
-<p class="anetos-lead">Anetos is early: v0.5 is the first public release (<a href="news/v0.5/">what's in it</a>), and APIs will change until 1.0. Follow along or help on <a href="https://github.com/anetos-dev/anetos">GitHub</a>; the <a href="https://github.com/anetos-dev/anetos/blob/main/docs/planning/roadmap.md">roadmap</a> says what's done and what's next.</p>
+<p class="anetos-lead">Anetos is early: v0.5 was the first public release, v0.6 adds frontends in React, Svelte and Vue (<a href="news/v0.6/">what's in it</a>), and APIs will change until 1.0. Follow along or help on <a href="https://github.com/anetos-dev/anetos">GitHub</a>; the <a href="https://github.com/anetos-dev/anetos/blob/main/docs/planning/roadmap.md">roadmap</a> says what's done and what's next.</p>
 
 </div>
